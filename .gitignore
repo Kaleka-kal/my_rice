@@ -11,3 +11,6 @@
 !niri/**
 !waybar/
 !waybar/**
+!.bashrc
+!Обои/
+!Обои/**
