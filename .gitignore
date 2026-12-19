@@ -1,0 +1,13 @@
+# Игнорировать абсолютно всё в .config
+*
+
+# Кроме самого .gitignore и нужных папок с настройками:
+!.gitignore
+!fastfetch/
+!fastfetch/**
+!foot/
+!foot/**
+!niri/
+!niri/**
+!waybar/
+!waybar/**
